@@ -381,37 +381,37 @@
     <message>
         <location filename="../pavucontrol.cc" line="87"/>
         <source>Card callback failure</source>
-        <translation>Kartes atzvanes kļūme</translation>
+        <translation>Kartes atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="110"/>
         <source>Sink callback failure</source>
-        <translation>Izvades (sink) atzvanes kļūme</translation>
+        <translation>Izvades (sink) atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="133"/>
         <source>Source callback failure</source>
-        <translation>Avota (source) atzvanes kļūme</translation>
+        <translation>Avota (source) atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="152"/>
         <source>Sink input callback failure</source>
-        <translation>Izvades ievades (sink input) atzvanes kļūme</translation>
+        <translation>Izvades ievades (sink input) atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="171"/>
         <source>Source output callback failure</source>
-        <translation>Avota izvades (source output) atzvanes kļūme</translation>
+        <translation>Avota izvades (source output) atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="211"/>
         <source>Client callback failure</source>
-        <translation>Klienta atzvanes kļūme</translation>
+        <translation>Klienta atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="227"/>
         <source>Server info callback failure</source>
-        <translation>Servera informācijas atzvanes kļūme</translation>
+        <translation>Servera informācijas atpakaļizsaukuma kļūme</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="245"/>
