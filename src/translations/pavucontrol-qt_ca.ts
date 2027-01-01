@@ -102,7 +102,7 @@
     <message>
         <location filename="../devicewidget.ui" line="85"/>
         <source>Set as default</source>
-        <translation type="unfinished"></translation>
+        <translation>Estableix com a predeterminat</translation>
     </message>
     <message>
         <location filename="../devicewidget.ui" line="103"/>
@@ -368,7 +368,7 @@
     <message>
         <location filename="../mainwindow.cc" line="1098"/>
         <source>Establishing connection to PulseAudio. Please wait...</source>
-        <translation>S&apos;està establint la connexió a PulseAudio. Espereu...</translation>
+        <translation>S&apos;estableix la connexió amb PulseAudio. Espereu...</translation>
     </message>
 </context>
 <context>
@@ -721,7 +721,7 @@
     <message>
         <location filename="../streamwidget.cc" line="34"/>
         <source>Terminate</source>
-        <translation>Finalitza la reproducció</translation>
+        <translation>Acaba</translation>
     </message>
 </context>
 </TS>

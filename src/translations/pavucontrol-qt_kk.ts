@@ -11,7 +11,7 @@
     <message>
         <location filename="../cardwidget.ui" line="29"/>
         <source>Card Name</source>
-        <translation>Карта атауы</translation>
+        <translation>Дыбыс картасының атауы</translation>
     </message>
     <message>
         <location filename="../cardwidget.ui" line="47"/>
@@ -46,7 +46,7 @@
     <message>
         <location filename="../channel.cc" line="160"/>
         <source>&lt;small&gt;Min&lt;/small&gt;</source>
-        <translation>&lt;small&gt;Мин&lt;/small&gt;</translation>
+        <translation>&lt;small&gt;Ең аз&lt;/small&gt;</translation>
     </message>
     <message>
         <location filename="../channel.cc" line="162"/>
@@ -56,7 +56,7 @@
     <message>
         <location filename="../channel.cc" line="165"/>
         <source>&lt;small&gt;&lt;i&gt;Base&lt;/i&gt;&lt;/small&gt;</source>
-        <translation>&lt;small&gt;&lt;i&gt;Негізгі&lt;/i&gt;&lt;/small&gt;</translation>
+        <translation>&lt;small&gt;&lt;i&gt;Базалық деңгей&lt;/i&gt;&lt;/small&gt;</translation>
     </message>
 </context>
 <context>
@@ -69,7 +69,7 @@
     <message>
         <location filename="../channelwidget.ui" line="20"/>
         <source>&lt;b&gt;left-front&lt;/b&gt;</source>
-        <translation>&lt;b&gt;сол-алдыңғы&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;алдыңғы сол жақ&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../channelwidget.ui" line="34"/>
@@ -92,17 +92,17 @@
     <message>
         <location filename="../devicewidget.ui" line="56"/>
         <source>Mute audio</source>
-        <translation>Дыбысты өшіру</translation>
+        <translation>Дыбысты сөндіру</translation>
     </message>
     <message>
         <location filename="../devicewidget.ui" line="69"/>
         <source>Lock channels together</source>
-        <translation>Арналарды бірге құлыптау</translation>
+        <translation>Арналарды бірге бекіту</translation>
     </message>
     <message>
         <location filename="../devicewidget.ui" line="85"/>
         <source>Set as default</source>
-        <translation>Негізгі ретінде орнату</translation>
+        <translation>Әдепкі ретінде орнату</translation>
     </message>
     <message>
         <location filename="../devicewidget.ui" line="103"/>
@@ -147,7 +147,7 @@
     <message>
         <location filename="../devicewidget.ui" line="238"/>
         <source>&lt;b&gt;Latency offset:&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Кідіріс ығысуы:&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Кідіріс түзетуі:&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../devicewidget.ui" line="245"/>
@@ -167,17 +167,17 @@
     <message>
         <location filename="../devicewidget.cc" line="227"/>
         <source>Sorry, but device renaming is not supported.</source>
-        <translation>Кешіріңіз, бірақ құрылғы атын өзгертуге қолдау көрсетілмейді.</translation>
+        <translation>Құрылғы атауын өзгертуге қолдау көрсетілмейді.</translation>
     </message>
     <message>
         <location filename="../devicewidget.cc" line="228"/>
         <source>You need to load module-device-manager in the PulseAudio server in order to rename devices</source>
-        <translation>Құрылғылардың атын өзгерту үшін PulseAudio серверіне module-device-manager модулін жүктеу керек</translation>
+        <translation>Құрылғылардың атауын өзгерту үшін PulseAudio серверіне module-device-manager модулін жүктеу керек</translation>
     </message>
     <message>
         <location filename="../devicewidget.cc" line="234"/>
         <source>Rename device %1 to:</source>
-        <translation>%1 құрылғысының атын келесіге өзгерту:</translation>
+        <translation>«%1» құрылғысының жаңа атауы:</translation>
     </message>
     <message>
         <location filename="../devicewidget.cc" line="241"/>
@@ -195,7 +195,7 @@
     <message>
         <location filename="../mainwindow.ui" line="55"/>
         <source>&lt;i&gt;No application is currently playing audio.&lt;/i&gt;</source>
-        <translation>&lt;i&gt;Қазіргі уақытта ешбір қолданба дыбысты ойнатып тұрған жоқ.&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;Қазір ешбір қолданба дыбыс ойнатып тұрған жоқ.&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="66"/>
@@ -226,12 +226,12 @@
     <message>
         <location filename="../mainwindow.ui" line="120"/>
         <source>&lt;i&gt;No application is currently recording audio.&lt;/i&gt;</source>
-        <translation>&lt;i&gt;Қазіргі уақытта ешбір қолданба дыбысты жазып жатқан жоқ.&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;Қазір ешбір қолданба дыбыс жазып жатқан жоқ.&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="185"/>
         <source>&lt;i&gt;No output devices available&lt;/i&gt;</source>
-        <translation>&lt;i&gt;Қолжетімді шығыс құрылғылары жоқ&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;Қолжетімді шығыс құрылғысы жоқ&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="204"/>
@@ -271,7 +271,7 @@
     <message>
         <location filename="../mainwindow.ui" line="250"/>
         <source>&lt;i&gt;No input devices available&lt;/i&gt;</source>
-        <translation>&lt;i&gt;Қолжетімді кіріс құрылғылары жоқ&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;Қолжетімді кіріс құрылғысы жоқ&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="269"/>
@@ -301,17 +301,17 @@
     <message>
         <location filename="../mainwindow.ui" line="298"/>
         <source>&amp;Configuration</source>
-        <translation>&amp;Конфигурация</translation>
+        <translation>&amp;Баптаулар</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="325"/>
         <source>&lt;i&gt;No cards available for configuration&lt;/i&gt;</source>
-        <translation>&lt;i&gt;Конфигурациялау үшін қолжетімді карталар жоқ&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;Баптауға болатын дыбыс карталары жоқ&lt;/i&gt;</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="336"/>
         <source>Show volume meters</source>
-        <translation>Дыбыс деңгейінің өлшегіштерін көрсету</translation>
+        <translation>Дыбыс деңгейінің индикаторларын көрсету</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="347"/>
@@ -333,7 +333,7 @@
         <location filename="../mainwindow.cc" line="165"/>
         <location filename="../mainwindow.cc" line="262"/>
         <source> (unplugged)</source>
-        <translation> (жалғанбаған)</translation>
+        <translation> (ажыратылған)</translation>
     </message>
     <message>
         <location filename="../mainwindow.cc" line="396"/>
@@ -343,22 +343,22 @@
     <message>
         <location filename="../mainwindow.cc" line="440"/>
         <source>Peak detect</source>
-        <translation>Шыңды анықтау</translation>
+        <translation>Ең жоғары деңгейді анықтау</translation>
     </message>
     <message>
         <location filename="../mainwindow.cc" line="441"/>
         <source>Failed to create monitoring stream</source>
-        <translation>Мониторинг ағынын жасау сәтсіз аяқталды</translation>
+        <translation>Бақылау ағынын жасау сәтсіз аяқталды</translation>
     </message>
     <message>
         <location filename="../mainwindow.cc" line="456"/>
         <source>Failed to connect monitoring stream</source>
-        <translation>Мониторинг ағынына қосылу сәтсіз аяқталды</translation>
+        <translation>Бақылау ағынын қосу сәтсіз аяқталды</translation>
     </message>
     <message>
         <location filename="../mainwindow.cc" line="596"/>
         <source>Ignoring sink-input due to it being designated as an event and thus handled by the Event widget</source>
-        <translation>Шығыс енгізуі (sink-input) оқиға ретінде белгіленгендіктен және Оқиға виджеті арқылы өңделетіндіктен еленбейді</translation>
+        <translation>Ойнату ағыны (sink-input) еленбейді, себебі ол оқиға ретінде белгіленген және оқиғалар виджеті оны өңдеп тұр</translation>
     </message>
     <message>
         <location filename="../mainwindow.cc" line="768"/>
@@ -368,7 +368,7 @@
     <message>
         <location filename="../mainwindow.cc" line="1098"/>
         <source>Establishing connection to PulseAudio. Please wait...</source>
-        <translation>PulseAudio қызметіне байланыс орнатылуда. Күте тұрыңыз...</translation>
+        <translation>PulseAudio қызметіне қосылуда. Күте тұрыңыз...</translation>
     </message>
 </context>
 <context>
@@ -381,27 +381,27 @@
     <message>
         <location filename="../pavucontrol.cc" line="87"/>
         <source>Card callback failure</source>
-        <translation>Картаның кері шақыру сәтсіздігі</translation>
+        <translation>Дыбыс картасының кері шақыру қатесі</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="110"/>
         <source>Sink callback failure</source>
-        <translation>Шығыстың (sink) кері шақыру сәтсіздігі</translation>
+        <translation>Шығыс құрылғысының (sink) кері шақыру қатесі</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="133"/>
         <source>Source callback failure</source>
-        <translation>Дереккөздің (source) кері шақыру сәтсіздігі</translation>
+        <translation>Кіріс құрылғысының (source) кері шақыру қатесі</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="152"/>
         <source>Sink input callback failure</source>
-        <translation>Шығыс енгізуінің (sink input) кері шақыру сәтсіздігі</translation>
+        <translation>Ойнату ағынының (sink input) кері шақыру қатесі</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="171"/>
         <source>Source output callback failure</source>
-        <translation>Дереккөз шығысының (source output) кері шақыру сәтсіздігі</translation>
+        <translation>Жазу ағынының (source output) кері шақыру қатесі</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="211"/>
@@ -417,7 +417,7 @@
         <location filename="../pavucontrol.cc" line="245"/>
         <location filename="../pavucontrol.cc" line="542"/>
         <source>Failed to initialize stream_restore extension: %s</source>
-        <translation>stream_restore кеңейтуін бастау сәтсіз аяқталды: %s</translation>
+        <translation>stream_restore кеңейтуін инициализациялау сәтсіз аяқталды: %s</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="263"/>
@@ -428,7 +428,7 @@
         <location filename="../pavucontrol.cc" line="281"/>
         <location filename="../pavucontrol.cc" line="556"/>
         <source>Failed to initialize device restore extension: %s</source>
-        <translation>Құрылғыны қалпына келтіру кеңейтуін бастау сәтсіз аяқталды: %s</translation>
+        <translation>Құрылғыны қалпына келтіру кеңейтуін инициализациялау сәтсіз аяқталды: %s</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="302"/>
@@ -439,7 +439,7 @@
         <location filename="../pavucontrol.cc" line="320"/>
         <location filename="../pavucontrol.cc" line="569"/>
         <source>Failed to initialize device manager extension: %s</source>
-        <translation>Құрылғылар менеджері кеңейтуін бастау сәтсіз аяқталды: %s</translation>
+        <translation>Құрылғылар менеджері кеңейтуін инициализациялау сәтсіз аяқталды: %s</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="339"/>
@@ -517,7 +517,7 @@
         <location filename="../pavucontrol.cc" line="584"/>
         <location filename="../pavucontrol.cc" line="635"/>
         <source>Connection failed, attempting reconnect</source>
-        <translation>Байланыс сәтсіз аяқталды, қайта қосылу әрекеті жасалуда</translation>
+        <translation>Қосылу сәтсіз аяқталды, қайта қосылу әрекеті жасалуда</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="607"/>
@@ -528,17 +528,17 @@
     <message>
         <location filename="../pavucontrol.cc" line="622"/>
         <source>Connection to PulseAudio failed. Automatic retry in 5s.&lt;br&gt;&lt;br&gt;In this case this is likely because PULSE_SERVER in the Environment/X11 Root Window Propertiesor default-server in client.conf is misconfigured.&lt;br&gt;This situation can also arrise when PulseAudio crashed and left stale details in the X11 Root Window.&lt;br&gt;If this is the case, then PulseAudio should autospawn again, or if this is not configured you shouldrun start-pulseaudio-x11 manually.</source>
-        <translation>PulseAudio-мен байланыс орнату сәтсіз аяқталды. 5 секундтан кейін автоматты түрде қайта байқап көру.&lt;br&gt;&lt;br&gt;Бұл жағдай көбінесе Environment/X11 Root Window Properties ішіндегі PULSE_SERVER немесе client.conf ішіндегі default-server дұрыс бапталмағандықтан орын алады.&lt;br&gt;Бұл жағдай сонымен қатар PulseAudio апатты түрде жабылып, X11 Root Window-да ескі деректерді қалдырғанда орын алуы мүмкін.&lt;br&gt;Егер солай болса, PulseAudio автоматты түрде қайта қосылуы керек, ал егер бұл бапталмаған болса, start-pulseaudio-x11 пәрменін қолмен іске қосуыңыз керек.</translation>
+        <translation>PulseAudio қызметіне қосылу сәтсіз аяқталды. 5 секундтан кейін қайта қосылу әрекеті автоматты түрде жасалады.&lt;br&gt;&lt;br&gt;Орта айнымалыларында немесе X11 түбірлік терезесінің қасиеттерінде PULSE_SERVER не client.conf файлында default-server дұрыс бапталмаған болуы мүмкін.&lt;br&gt;Бұл жағдай PulseAudio апаттық түрде тоқтап, X11 түбірлік терезесінде ескі деректер қалып қойғанда да туындауы мүмкін.&lt;br&gt;Ондайда PulseAudio қайтадан автоматты түрде іске қосылуы керек. Автоматты іске қосу бапталмаған болса, start-pulseaudio-x11 командасын қолмен орындаңыз.</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="671"/>
         <source>Select a specific tab on load.</source>
-        <translation>Жүктеу кезінде белгілі бір бетті таңдаңыз.</translation>
+        <translation>Іске қосылғанда көрсетілетін бетті таңдау.</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="674"/>
         <source>Retry forever if pa quits (every 5 seconds).</source>
-        <translation>pa жұмысын тоқтатса, шексіз қайталау (әр 5 секунд сайын).</translation>
+        <translation>pa жұмысын тоқтатса, қайта қосылу әрекетін шектеусіз қайталау (әр 5 секунд сайын).</translation>
     </message>
     <message>
         <location filename="../pavucontrol.cc" line="677"/>
@@ -548,7 +548,7 @@
     <message>
         <location filename="../pavucontrol.cc" line="702"/>
         <source>Fatal Error: Unable to connect to PulseAudio</source>
-        <translation>Фаталды қате: PulseAudio-ға қосылу мүмкін емес</translation>
+        <translation>Түзетілмейтін қате: PulseAudio қызметіне қосылу мүмкін емес</translation>
     </message>
 </context>
 <context>
@@ -564,7 +564,7 @@
     <message>
         <location filename="../sinkinputwidget.cc" line="36"/>
         <source>on</source>
-        <translation>қосулы</translation>
+        <translation>шығыс құрылғысы</translation>
     </message>
     <message>
         <location filename="../sinkinputwidget.cc" line="39"/>
@@ -630,7 +630,7 @@
     <message>
         <location filename="../sourceoutputwidget.cc" line="35"/>
         <source>from</source>
-        <translation>қайдан</translation>
+        <translation>кіріс құрылғысы</translation>
     </message>
     <message>
         <location filename="../sourceoutputwidget.cc" line="39"/>
@@ -696,7 +696,7 @@
     <message>
         <location filename="../streamwidget.ui" line="32"/>
         <source>Device Title</source>
-        <translation>Құрылғы тақырыбы</translation>
+        <translation>Құрылғы атауы</translation>
     </message>
     <message>
         <location filename="../streamwidget.ui" line="52"/>
@@ -716,7 +716,7 @@
     <message>
         <location filename="../streamwidget.ui" line="79"/>
         <source>Lock channels together</source>
-        <translation>Арналарды бірге құлыптау</translation>
+        <translation>Арналарды бірге бекіту</translation>
     </message>
     <message>
         <location filename="../streamwidget.cc" line="34"/>
